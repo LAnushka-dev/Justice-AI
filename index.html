@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botpress Webchat</title>
+    <!-- Include Botpress webchat script -->
+    <script src="https://cdn.botpress.cloud/webchat/v2.3/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2025/04/06/15/20250406155825-XRDP6AUI.js"></script>
+    <style>
+        /* Basic styles to center content */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f1f1f1;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .btn-start-chat {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #0084ff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .btn-start-chat:hover {
+            background-color: #006bb3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Welcome to Our AI Law Advisor Bot!</h1>
+        <p>Click the button below to start chatting with our bot.</p>
+        <button class="btn-start-chat" onclick="startChat()">Start Chat</button>
+    </div>
+
+    <script>
+        // Function to open the provided link when the button is clicked
+        function startChat() {
+            // URL for the Botpress webchat
+            const chatUrl = "https://cdn.botpress.cloud/webchat/v2.3/shareable.html?configUrl=https://files.bpcontent.cloud/2025/04/06/15/20250406155825-6A55RZZ7.json";
+            
+            // Open the URL in a new window
+            window.open(chatUrl, "_blank");
+        }
+    </script>
+</body>
+
+</html>
